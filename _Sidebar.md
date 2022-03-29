@@ -1,4 +1,4 @@
-**[Home]()**
+**[Home](https://github.com/DIT113-V22/group-03/wiki)**
 
 **Milestones**
 * [Android application](https://github.com/DIT113-V22/group-03/wiki/Android-application)
