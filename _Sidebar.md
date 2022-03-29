@@ -1,4 +1,9 @@
 [Homepage]()
-
-[Milestones]
+[Milestones]()
 * [Android application]()
+* [Emulator]()
+* [Server logic]()
+* [Server/Emulator communication]()
+* [Server/Client communication]()
+* [New regular landscapes]()
+* [Extended landscapes]()
