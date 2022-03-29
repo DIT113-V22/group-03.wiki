@@ -6,7 +6,7 @@
 Welcome to **Group 3 TankBattle** Homepage. To get to our **README** file follow this link: [README](https://github.com/DIT113-V22/group-03/blob/master/README.md).
 
 ## Features
-* [Android application]()
+* [Android application](https://github.com/DIT113-V22/group-03/wiki/Android-application)
 * [Emulator]()
 * [Server logic]()
 * [Server/Emulator communication]()
