@@ -1,4 +1,4 @@
-[Homepage]()
+[Home]()
 
 [Milestones]()
 * [Android application]()
