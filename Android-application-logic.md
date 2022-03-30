@@ -1,5 +1,3 @@
-# Milestone
-
 ## Description
 Create an Android application to control the tank.
 
