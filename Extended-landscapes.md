@@ -1,5 +1,3 @@
-# Extended landscapes
-
 ## Descriptions
 Use Godot game engine to create extended landscapes with additional features such as supply drops and defensive zones.
 
