@@ -1,7 +1,7 @@
 **[Home](https://github.com/DIT113-V22/group-03/wiki)**
 
 **Milestones**
-* [Android application logic](https://github.com/DIT113-V22/group-03/wiki/Android-application)
+* [Android application logic](https://github.com/DIT113-V22/group-03/wiki/Android-application-logic)
 * [Emulator](https://github.com/DIT113-V22/group-03/wiki/Emulator)
 * [Server logic](https://github.com/DIT113-V22/group-03/wiki/Server-logic)
 * [Server/Emulator communication](https://github.com/DIT113-V22/group-03/wiki/Server-Emulator-communication)
