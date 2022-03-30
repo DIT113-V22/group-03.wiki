@@ -1,5 +1,3 @@
-# Milestone
-
 ## Description
 Create modifications to the emulator focusing on features of the tank.
 
