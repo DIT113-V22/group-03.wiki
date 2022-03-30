@@ -1,5 +1,3 @@
-# Milestone
-
 ## Description
 Create a GUI for players to interact with the Android application.
 
