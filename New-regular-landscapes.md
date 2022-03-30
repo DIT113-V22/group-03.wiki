@@ -1,5 +1,3 @@
-# New regular landscapes
-
 ## Description
 Use Godot game engine to create a new landscape to be used in SMCE emulator. Each new landscape will be a battle arena without elevation but with obstacles. 
 
