@@ -1,4 +1,4 @@
-# MQTT communication
+# Milestone
 
 ## Description 
 Establish communication between system components.
