@@ -16,7 +16,6 @@ Welcome to **Group 3 TankBattle** Homepage. To get to our **README** file follow
 
 ## Resources
 * [Eclipse Mosquitto™](https://mosquitto.org/)
-> to be added
 
 ## Team members
 * Emma Litvin
