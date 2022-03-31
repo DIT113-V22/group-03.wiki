@@ -1,8 +1,7 @@
 **[Home](https://github.com/DIT113-V22/group-03/wiki)**
 
 **Milestones**
-* [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/1)[Android application logic](https://github.com/DIT113-V22/group-03/wiki/Android-application-logic)
-* [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/8)[Android application GUI](https://github.com/DIT113-V22/group-03/wiki/Android-application-GUI)
+* [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/1)[Android application](https://github.com/DIT113-V22/group-03/wiki/Android-application)
 * [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/2)[Emulator](https://github.com/DIT113-V22/group-03/wiki/Emulator)
 * [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/3)[Server logic](https://github.com/DIT113-V22/group-03/wiki/Server-logic)
 * [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/5)[MQTT communication](https://github.com/DIT113-V22/group-03/wiki/MQTT-communication)
