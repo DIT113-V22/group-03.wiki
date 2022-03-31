@@ -15,6 +15,7 @@ Welcome to **Group 3 TankBattle** Homepage. To get to our **README** file follow
 * [Extended landscapes](https://github.com/DIT113-V22/group-03/wiki/Extended-landscapes)
 
 ## Resources
+* [Eclipse Mosquitto™](https://mosquitto.org/)
 > to be added
 
 ## Team members
