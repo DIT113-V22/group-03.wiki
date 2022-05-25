@@ -15,6 +15,9 @@ Welcome to **Group 3 TankBattle** Homepage. To get to our **README** file follow
 
 ## Resources
 * [Eclipse Mosquitto™](https://mosquitto.org/)
+* [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd)
+* [Blender](https://www.blender.org/)
+* [Godot](https://godotengine.org/)
 
 ## Team members
 * Emma Litvin
