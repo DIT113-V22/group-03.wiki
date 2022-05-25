@@ -1,7 +1,8 @@
 **[Home](https://github.com/DIT113-V22/group-03/wiki)**
 
+[Installation and setup](https://github.com/DIT113-V22/group-03/wiki/Installation-and-setup)
+
 **Milestones**
-* [Installation and setup](https://github.com/DIT113-V22/group-03/wiki/Installation-and-setup)
 * [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/1)[Android application](https://github.com/DIT113-V22/group-03/wiki/Android-application)
 * [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/2)[Emulator](https://github.com/DIT113-V22/group-03/wiki/Emulator)
 * [Milestone: ](https://github.com/DIT113-V22/group-03/milestone/3)[Server logic](https://github.com/DIT113-V22/group-03/wiki/Server-logic)
