@@ -1,0 +1,1 @@
+## Out of scope for TankBattle 1.0.0.
