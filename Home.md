@@ -13,12 +13,6 @@ Welcome to **Group 3 TankBattle** Homepage. To get to our **README** file follow
 * [New regular landscape](https://github.com/DIT113-V22/group-03/wiki/New-regular-landscape)
 * [Extended landscapes](https://github.com/DIT113-V22/group-03/wiki/Extended-landscapes)
 
-## Resources
-* [Eclipse Mosquitto™](https://mosquitto.org/)
-* [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd)
-* [Blender](https://www.blender.org/)
-* [Godot](https://godotengine.org/)
-
 ## Team members
 * Emma Litvin
 * Robert Einer
