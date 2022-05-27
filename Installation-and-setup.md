@@ -55,7 +55,7 @@ Drag `export_moon_crater.pkg` to
 
 6. Launch Android Studio and locate `TankBattle/android-app/app/src/main/java/org/dit113group3/androidapp/MainActivity.kt`, line 47, and replace the value of `LOCALHOST` with your IPv4 address.
 
-7. In Android Studio, build an Android Package (APK) and export it to every player’s Android device.
+7. In Android Studio, build an Android Package (APK) and export it to every player’s Android device. You can disregard any errors that Android Studio may highlight, the application will build just fine.
 
 8. Run the Android Package on your Android device(s) to install the TankBattle app.
 
