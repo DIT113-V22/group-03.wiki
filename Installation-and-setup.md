@@ -72,6 +72,8 @@ Drag `export_moon_crater.pkg` to
 14. Launch the TankBattle Android app and select play on all the players’ devices.
 
 
+## Losing connection
+
 The Java desktop app may lose connection to the MQTT broker at any point in time. If that is the case, follow these steps:
 
 
