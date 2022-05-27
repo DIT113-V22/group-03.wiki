@@ -1,11 +1,15 @@
 ## Description
-Use Godot game engine to create a new landscape to be used in SMCE emulator. Each new landscape will be a battle arena without elevation but with obstacles. 
+Create a new landscape to be used in the SMCE emulator.
 
 ## Functional requirements
-* The ground of each landscape shall be flat.
-* Each landscape shall contain obstacles.
-* Each landscape shall contain background.
+* The new landscape shall contain a solid surface.
+* The new landscape shall have a background environment.
+* The new landscape shall have a light source.
+* The new landscape shall have a camera view point.
+* The new landscape shall have a Moon gravity.
+* The new landscape shall have invisible walls to prevent tanks from leaving the battlefield.
 
 ## Non-functional requirements:
-* Each landscape shall be sufficiently sized.
-* Each landscape shall provide clear visibility.
+* The new landscape shall resemble the Moon surface. 
+* The new landscape shall be sufficiently sized.
+* The new landscape shall provide clear visibility.
