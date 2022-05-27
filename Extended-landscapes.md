@@ -9,3 +9,5 @@ Use Godot game engine to create extended landscapes with additional features suc
 ## Non-functional requirements
 * Different additional areas shall be easily recognisable to the user.
 
+## Out of scope for TankBattle 1.0.0.
+
