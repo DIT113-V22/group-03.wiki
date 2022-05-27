@@ -26,20 +26,20 @@ Drag `export_moon_crater.pkg` to
 2. Add/edit Mosquitto configuration file.
 
     1. (Windows) Run Notepad as administrator and add the following in the file: 
-    ```
-    listener 1883 <YOUR IPv4>
-    allow_anonymous true
-    ```
-    Make sure to insert your IPv4 address. Save as `.config` in the same folder as the mosquitto executable.
+        ```
+        listener 1883 <YOUR IPv4>
+        allow_anonymous true
+        ```
+        Make sure to insert your IPv4 address. Save as `.config` in the same folder as the mosquitto executable.
 
     2. (MacOS) navigate to `Macintosh HD/usr/local/etc/mosquitto` or `Macintosh HD/opt/homebrew/Cellar/mosquitto/<MOSQUITTO_VERSION (e.g., 2.0.14)>/etc/mosquitto` (MacOS M1)
 
-    Add the following lines to `mosquitto.conf`
-    ```
-    listener 1883 <YOUR IPv4>
-    allow_anonymous true
-    ```
-    Save the changes to the file.
+        Add the following lines to `mosquitto.conf`
+        ```
+        listener 1883 <YOUR IPv4>
+        allow_anonymous true
+        ```
+       Save the changes to the file.
 
 
 3. Run the MQTT broker.
