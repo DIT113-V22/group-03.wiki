@@ -7,7 +7,7 @@ Create an Android application to control the tank.
     * Main menu screen shall connect all other screens
     * Game screen:
         * shall contain a shoot button.
-	* The shoot button shall be animated to visually represent the shot cooldown.
+	* The shoot button shall be animated to visually represent the shoot cooldown.
         * shall contain a joystick.
         * shall contain a dynamic health bar that displays the tank's health.
 	* When empty, the health bar shall display “GAME OVER” on it.
