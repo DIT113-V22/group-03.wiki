@@ -67,7 +67,7 @@ Drag `export_moon_crater.pkg` to
 
 12. In SMCE, add the desired amount of sketches. One sketch per player. Make sure that you select the included tank.ino sketch. Once added, compile the sketch.
 
-13. Start as many tanks as players in SMCE. Double check that each tank has received a token.
+13. Start as many tanks as players in SMCE. Double check that each tank has received a token, which can be done either through each tank's `Serial` or through your IDE's console.
 
 14. Launch the TankBattle Android app and select play on all the players’ devices.
 
